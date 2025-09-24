@@ -1,0 +1,119 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  color: #222;
+  background: #fff;
+}
+
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* Header */
+.site-header {
+  background: #f8f8f8;
+  border-bottom: 1px solid #eee;
+}
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 0;
+}
+.site-title {
+  font-size: 24px;
+  font-weight: bold;
+}
+.site-nav a {
+  margin-left: 16px;
+  text-decoration: none;
+  color: #222;
+  font-weight: 600;
+}
+
+/* Hero */
+.hero {
+  position: relative;
+  height: 60vh;
+  background: url("../images/hero.jpg") center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: #fff;
+}
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.35);
+}
+.hero-inner {
+  position: relative;
+  z-index: 2;
+}
+.hero-inner h2 {
+  font-size: 36px;
+  margin-bottom: 12px;
+}
+.hero-inner p {
+  font-size: 18px;
+}
+
+/* Sections */
+.section {
+  padding: 60px 0;
+}
+.section h2 {
+  font-size: 28px;
+  margin-bottom: 16px;
+  text-align: left;
+}
+.section p {
+  color: #555;
+}
+
+/* Two Column Layout */
+.two-column {
+  display: flex;
+  gap: 24px;
+  align-items: center;
+}
+.two-column img {
+  width: 50%;
+  border-radius: 4px;
+  object-fit: cover;
+}
+.two-column .text {
+  width: 50%;
+}
+.two-column.reverse {
+  flex-direction: row-reverse;
+}
+
+/* Footer */
+.site-footer {
+  background: #f8f8f8;
+  padding: 30px 0;
+  text-align: center;
+  color: #666;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .two-column {
+    flex-direction: column;
+  }
+  .two-column img,
+  .two-column .text {
+    width: 100%;
+  }
+}
